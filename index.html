@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Hajimalan Shaik — Full-Stack Developer</title>
 <script>document.documentElement.classList.add('js');</script>
-<meta name="description" content="Hajimalan Shaik — Full-Stack Developer (Flutter · ASP.NET Core · MySQL) based in Kuwait. 4+ years building production mobile and web software end to end." />
+<meta name="description" content="Hajimalan Shaik — Full-Stack Developer (Flutter · ASP.NET Core · MySQL) based in Kuwait. 5+ years building production mobile and web software end to end." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -176,6 +176,7 @@
     text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:8px}
   .proj h3{font-family:"Bricolage Grotesque";font-weight:700;font-size:1.4rem;letter-spacing:-.01em;margin-bottom:10px}
   .proj.feature h3{font-size:1.75rem}
+  .proj.wide{grid-column:span 2}
   .proj p{color:var(--muted);font-size:.96rem;margin-bottom:16px}
   .proj .tags{display:flex;flex-wrap:wrap;gap:7px}
   .proj .tags span{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--muted);
@@ -219,6 +220,7 @@
     .portrait-wrap{order:-1;justify-self:start}
     .about-grid,.skills-grid,.proj-grid{grid-template-columns:1fr}
     .proj.feature{grid-column:span 1;grid-template-columns:1fr}
+    .proj.wide{grid-column:span 1}
     .proj-visual{min-height:150px}
     .nav-links{display:none}
     .nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;
@@ -253,7 +255,7 @@
         <span class="eyebrow reveal">Full-Stack Developer · Kuwait</span>
         <h1 class="name reveal">Hajimalan<br><span class="light">Shaik</span></h1>
         <div class="role reveal">I build <b>production software</b> end to end.</div>
-        <p class="lede reveal">4+ years turning ideas into shipped products — from MySQL schema to Flutter UI. I re-architected a legacy system into a modern, role-based mobile platform on Google Play, with real-time notifications and live payment-terminal integration.</p>
+        <p class="lede reveal">5+ years turning ideas into shipped products — from MySQL schema to Flutter UI. I re-architected a legacy system into a modern, role-based mobile platform on Google Play, with real-time notifications and live payment-terminal integration.</p>
         <div class="hero-cta reveal">
           <a class="btn btn-primary" href="#work">View my work</a>
           <a class="btn btn-ghost" href="Hajimalan_Shaik_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
@@ -289,13 +291,13 @@
       </div>
       <div class="about-grid">
         <div class="reveal">
-          <p>I'm a full-stack developer based in Kuwait with <b>4+ years</b> of professional experience building secure, reliable software that real businesses run on every day.</p>
+          <p>I'm a full-stack developer based in Kuwait with <b>5+ years</b> of professional experience building secure, reliable software that real businesses run on every day.</p>
           <p>At <b>Varari Global Steam</b>, I own the company's flagship mobile platform end to end — a <b>Flutter</b> Android app backed by an <b>ASP.NET Core 9</b> API over MySQL. I rebuilt it from a legacy ColdFusion system into a clean, role-based architecture, published it to Google Play, and wired in real-time notifications and live KNET payment terminals.</p>
           <p>Before Kuwait, I spent 2.5 years at <b>Cognizant</b> delivering enterprise identity &amp; access management on SailPoint and ForgeRock — a strong foundation in Java, SQL, and systems that have to be correct and secure.</p>
-          <p>I care about clean architecture, honest problem-solving, and building things that actually hold up in production.</p>
+          <p>I care about clean architecture, honest problem-solving, and building things that actually hold up in production. Right now I'm expanding into cloud with <b>Azure</b> and <b>AWS</b>.</p>
         </div>
         <div class="stats reveal">
-          <div class="stat"><div class="n">4+</div><div class="l">Years building production software</div></div>
+          <div class="stat"><div class="n">5+</div><div class="l">Years building production software</div></div>
           <div class="stat"><div class="n">5</div><div class="l">Operational roles in one app</div></div>
           <div class="stat"><div class="n">400+</div><div class="l">Enterprise IAM tasks resolved</div></div>
           <div class="stat"><div class="n">Live</div><div class="l">App published on Google Play</div></div>
@@ -315,7 +317,7 @@
       </div>
       <div class="skills-grid">
         <div class="skill-card reveal"><h4>Languages</h4><div class="chips">
-          <span class="chip">Dart</span><span class="chip">C#</span><span class="chip">SQL</span><span class="chip">Java</span><span class="chip">PHP</span><span class="chip">JavaScript</span><span class="chip">HTML/CSS</span><span class="chip">Kotlin</span>
+          <span class="chip">Dart</span><span class="chip">C#</span><span class="chip">SQL</span><span class="chip">TypeScript</span><span class="chip">Java</span><span class="chip">PHP</span><span class="chip">JavaScript</span><span class="chip">HTML/CSS</span><span class="chip">Kotlin</span>
         </div></div>
         <div class="skill-card reveal"><h4>Mobile &amp; Frontend</h4><div class="chips">
           <span class="chip">Flutter</span><span class="chip">Riverpod</span><span class="chip">GoRouter</span><span class="chip">Dio</span><span class="chip">REST APIs</span><span class="chip">jQuery</span><span class="chip">Bootstrap</span>
@@ -324,10 +326,10 @@
           <span class="chip">ASP.NET Core 9</span><span class="chip">JWT auth</span><span class="chip">SignalR</span><span class="chip">Background services</span><span class="chip">ColdFusion</span>
         </div></div>
         <div class="skill-card reveal"><h4>Data &amp; Infra</h4><div class="chips">
-          <span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">Query optimization</span><span class="chip">IIS</span><span class="chip">Git / GitHub</span><span class="chip">Firebase (FCM)</span>
+          <span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">Query optimization</span><span class="chip">IIS</span><span class="chip">Git / GitHub</span><span class="chip">Firebase (FCM)</span><span class="chip">Azure (AZ-900 in progress)</span>
         </div></div>
         <div class="skill-card reveal"><h4>Integrations</h4><div class="chips">
-          <span class="chip">KNET PAX terminal</span><span class="chip">KNET Online</span><span class="chip">Google Play Console</span><span class="chip">Barcode scanning</span>
+          <span class="chip">KNET PAX terminal</span><span class="chip">TLS + certificate pinning</span><span class="chip">Google Play Console</span><span class="chip">Barcode scanning</span>
         </div></div>
         <div class="skill-card reveal"><h4>Enterprise IAM</h4><div class="chips">
           <span class="chip">SailPoint IdentityIQ</span><span class="chip">ForgeRock</span><span class="chip">LDAP / AD</span><span class="chip">Beanshell</span>
@@ -348,13 +350,13 @@
       <div class="timeline">
         <div class="tl-item reveal">
           <div class="tl-when">JUL 2024 — PRESENT · KUWAIT</div>
-          <div class="tl-role">Full-Stack Developer</div>
+          <div class="tl-role">Full Stack Engineer</div>
           <div class="tl-co">Varari Global Steam</div>
           <ul>
             <li>Own the company's flagship Driver App end to end — Flutter frontend + ASP.NET Core 9 API over MySQL, published to Google Play.</li>
             <li>Re-architected a legacy ColdFusion/PHP system into a clean, role-based platform serving multiple operational roles from one codebase.</li>
-            <li>Built real-time notifications (SignalR + Firebase) and integrated live KNET card terminals over a persistent TLS socket.</li>
-            <li>Earlier: built the company's operations web portal and an internal inventory/POS system in jQuery, PHP and MariaDB.</li>
+            <li>Built real-time notifications (SignalR + Firebase) and integrated live KNET card terminals over a persistent TLS socket, with protection against double charges.</li>
+            <li>Built the company's operations web portal and a branch inventory, ordering and order-tracking system in jQuery, TypeScript, PHP and MySQL.</li>
           </ul>
         </div>
         <div class="tl-item reveal">
@@ -386,7 +388,7 @@
           <div>
             <div class="kicker"><span class="badge">Flagship</span> Mobile Platform</div>
             <h3>Varari Driver App</h3>
-            <p>A full logistics platform for a laundry &amp; delivery business — Flutter Android app on an ASP.NET Core 9 backend. I migrated it off a legacy ColdFusion system and designed a role-based architecture serving Driver, Operation, Maintenance, Quality and Cashier roles from a single codebase, with real-time alerts and live KNET payment processing. Published on Google Play.</p>
+            <p>A full logistics platform for a laundry &amp; delivery business — Flutter Android app on an ASP.NET Core 9 backend. I migrated it off a legacy ColdFusion system and designed a role-based architecture serving Driver, Operation, Maintenance, Quality and Cashier roles from a single codebase, with real-time alerts and live KNET payment processing. <a href="https://play.google.com/store/apps/details?id=com.varari.laundry.driver" target="_blank" rel="noopener" style="color:var(--accent)">Published on Google&nbsp;Play&nbsp;↗</a></p>
             <div class="tags">
               <span>Flutter</span><span>Riverpod</span><span>ASP.NET Core 9</span><span>MySQL</span><span>SignalR</span><span>FCM</span><span>KNET</span>
             </div>
@@ -396,12 +398,19 @@
 
         <article class="proj reveal">
           <div class="kicker">Web · Internal Tools</div>
-          <h3>Operations Portal &amp; POS</h3>
-          <p>A web portal for driver pickup/delivery reporting and late-delivery tracking, plus an internal inventory/POS system where branches order stock and supervisors review every order.</p>
-          <div class="tags"><span>jQuery</span><span>PHP</span><span>MariaDB</span><span>Bootstrap</span></div>
+          <h3>Operations Portal &amp; Inventory</h3>
+          <p>A web portal for driver pickup/delivery reporting and late-delivery tracking, plus a branch inventory and ordering system: branches order and report stock, supervisors see every order, and each order is tracked from store to driver to shop until delivery.</p>
+          <div class="tags"><span>jQuery</span><span>TypeScript</span><span>PHP</span><span>MySQL</span><span>HTML</span></div>
         </article>
 
         <article class="proj reveal">
+          <div class="kicker">Payments · Security</div>
+          <h3>KNET Card Terminal Integration</h3>
+          <p>Connected the cashier app directly to in-branch KNET card terminals over a persistent TLS socket with certificate pinning. Safe retries mean a card is never charged twice, and approved payments are recorded in one database transaction.</p>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>TLS</span><span>ASP.NET Core</span><span>KNET</span></div>
+        </article>
+
+        <article class="proj wide reveal">
           <div class="kicker">Security · Enterprise</div>
           <h3>Identity &amp; Access Management</h3>
           <p>Enterprise IAM on SailPoint IdentityIQ &amp; ForgeRock — application onboarding, Joiner–Leaver–Mover lifecycle, and Beanshell/Java automation across a large client environment.</p>
